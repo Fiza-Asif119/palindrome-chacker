@@ -1,0 +1,108 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* The body uses 100vh (viewport height) to ensure 
+   the content is always centered on any screen size.
+*/
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    padding: 20px; /* Prevents card from touching screen edges on mobile */
+}
+
+/* Responsive Container: 
+   'width: 100%' makes it fluid.
+   'max-width' prevents it from getting too big on desktop.
+*/
+.p_checker {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+#heading {
+    color: #1a1a1a;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+/* Inputs and buttons set to 100% width 
+   so they fill the responsive container.
+*/
+#input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+    margin-bottom: 10px;
+}
+
+#input:focus {
+    border-color: #302b63;
+}
+
+#check {
+    width: 100%;
+    padding: 15px;
+    background: #302b63;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#check:hover {
+    background: #24243e;
+    transform: scale(1.02);
+}
+
+#text {
+    margin-top: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #302b63;
+    word-wrap: break-word; /* Ensures long words don't break the layout */
+}
+
+/* Hide your original <br> tags to control spacing via CSS instead */
+br {
+    display: none;
+}
+
+/* MOBILE OPTIMIZATION 
+   Adjusts for screens smaller than 400px 
+*/
+@media (max-width: 400px) {
+    .p_checker {
+        padding: 1.5rem 1rem;
+    }
+    
+    #heading {
+        font-size: 1.3rem;
+    }
+}
