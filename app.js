@@ -1,5 +1,5 @@
 function palindromeChecker(){
-    var word = document.getElementById("input").value;
+    var word = document.getElementById("input").value.toLowerCase();
     var reverse = "";
     var result = document.getElementById("text");
     for(var i=word.length-1; i>=0; i--){
